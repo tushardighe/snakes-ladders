@@ -72,10 +72,11 @@ Padding 40 on all sides. Gaps 18 between rows.
 ### 5.2 Board
 
 - 6 x 6 squares, 36 in all. Frame: 6 px `#3D1029` border, radius 22.
-- Squares alternate white and `#FBE3EC`, with 2 px `#C99BB0` lines.
+- Squares alternate white and `#FBE3EC`, with 3 px `#C99BB0` lines.
 - Numbering starts at 1 in the bottom-left corner and snakes upward: the bottom row runs left to right, the next row right to left, and so on. Square 36 is in the top-left corner.
-- Each square's number is in its top-left corner at 36 px, weight 900, on a white rounded patch so it stays readable where a snake or ladder passes behind it.
-- Snakes and ladders are drawn above the square colours and below the numbers and tokens.
+- Each square's number fills the square: 84 px, weight 900, `#5C2A44`, centred, with a thin (2.5 px) white edge.
+- Drawing order: square colours, then ladders and snakes, then numbers, then tokens. Ladders and snakes are painted together at 55 percent strength, so the numbers on top of them stay the strongest thing in each square.
+- A square with a token on it shows the token instead of its number.
 
 The layout is fixed and the same in every game:
 
@@ -85,20 +86,22 @@ The layout is fixed and the same in every game:
 | 11 to 26 | 28 to 10 |
 | 20 to 33 | 17 to 5 |
 
-- **Ladder:** two straight `#3D1029` rails 8 units thick (on a 600 unit board), 34 units apart, with rungs about every 42 units, running between the centres of its two squares.
-- **Snake:** a wavy body 24 units thick in the accent colour, three half-waves of about 20 units, with a dotted white line along its centre, and a round head (radius 24) with two white eyes on the higher-numbered square.
+- **Ladder:** two straight rails 42 units apart (on a 600 unit board) with rungs about every 40 units. Rails and rungs are wood `#D08A3C` with a `#3D1029` outline, 15 units thick in all, on a white casing.
+- **Snake:** a wavy body 26 units thick in the accent colour with a `#3D1029` outline and a white casing, narrowing to a point at the tail, with white dots along its centre. The round head (radius 26) is on the higher-numbered square and has two white eyes with dark pupils and a forked tongue.
+- A ladder runs from near the bottom edge of its lower square to near the top edge of its upper square, and a snake's tail ends in the bottom-right corner of its square, so the ends show beside the numbers. Each snake's head and bend are placed so that no tail lies on a ladder and a snake crosses a ladder rather than lying along it.
 - Ladders and snakes are told apart by form: straight with rungs, or wavy with a head. Colour is not needed to tell them apart.
 
 ### 5.3 Tokens
 
-- **Her token:** a solid `#3D1029` circle, 56 px.
-- **The tablet's token:** a hollow square, 52 px, with a 10 px `#3D1029` border and a white centre.
-- Both have a 5 px white halo so they stand out on any square, and sit in the lower half of the square, side by side when they share one.
+- **Her token:** a 76 px circle, blue `#1F5FD0` with a thick `#3D1029` rim.
+- **The tablet's token:** a 70 px square, yellow `#FFD166` with a 10 px `#3D1029` border.
+- Shape tells them apart, and so does lightness: in greyscale one is a dark disc and the other a light square. Neither is the colour of a ladder or a snake.
+- Both have a 4 px white halo and sit in the middle of the square. When they share a square they stand side by side at 75 percent size.
 - Both start on square 1.
 
 ### 5.4 Who is where
 
-Two lines at 32 px, weight 900, each starting with a small copy of the token: "You: square n" and "Tablet: square n".
+Two lines at 32 px, weight 900, each starting with a small copy of the token in its colours: "You: square n" and "Tablet: square n".
 
 ### 5.5 The dice
 

@@ -35,6 +35,9 @@ object Palette {
     val SoftBorder = Color(0xFFF3A9C4)
     val Petal = Color(0xFFEE7FA8)
     val White = Color(0xFFFFFFFF)
+    val TokenBlue = Color(0xFF1F5FD0)
+    val Wood = Color(0xFFD08A3C)
+    val Number = Color(0xFF5C2A44)
     val Scrim = Ink.copy(alpha = 0.6f)
 }
 

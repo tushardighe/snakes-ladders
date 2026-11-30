@@ -196,7 +196,7 @@ private fun WhoIsWhere(state: UiState, maxWidth: Dp) {
             BasicText(first, style = style, maxLines = 1, softWrap = false)
         }
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = gap) {
-            Canvas(Modifier.size(s.dp(44))) { drawSquareToken(center, size.minDimension, s.dp(9).toPx()) }
+            Canvas(Modifier.size(s.dp(44))) { drawSquareToken(center, size.minDimension, s.dp(7).toPx()) }
             BasicText(second, style = style, maxLines = 1, softWrap = false)
         }
     }
