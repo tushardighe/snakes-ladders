@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A small board with a ladder and a snake, inside the adaptive-icon safe zone. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Frame -->
+    <path
+        android:fillColor="#3D1029"
+        android:pathData="M32,26h44a6,6 0,0 1,6 6v44a6,6 0,0 1,-6 6h-44a6,6 0,0 1,-6 -6v-44a6,6 0,0 1,6 -6z" />
+    <!-- Squares -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M32,29h44a3,3 0,0 1,3 3v44a3,3 0,0 1,-3 3h-44a3,3 0,0 1,-3 -3v-44a3,3 0,0 1,3 -3z" />
+    <path
+        android:fillColor="#FBE3EC"
+        android:pathData="M54,29h22a3,3 0,0 1,3 3v22h-25z M29,54h25v25h-22a3,3 0,0 1,-3 -3z" />
+    <!-- Ladder -->
+    <path
+        android:strokeColor="#3D1029"
+        android:strokeWidth="3.4"
+        android:strokeLineCap="round"
+        android:pathData="M37,73L37,37 M49,73L49,37 M37,46L49,46 M37,55L49,55 M37,64L49,64" />
+    <!-- Snake -->
+    <path
+        android:strokeColor="#A8245F"
+        android:strokeWidth="6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M68,38C58,45 77,51 67,58C59,64 72,68 63,73" />
+    <path
+        android:fillColor="#A8245F"
+        android:pathData="M62,38a6,6 0,1 0,12 0a6,6 0,1 0,-12 0z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M64,37.2a1.5,1.5 0,1 0,3 0a1.5,1.5 0,1 0,-3 0z M69,37.2a1.5,1.5 0,1 0,3 0a1.5,1.5 0,1 0,-3 0z" />
+</vector>

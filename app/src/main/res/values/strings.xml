@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Snakes and Ladders</string>
+
+    <!-- The game screen (PRD 5). Every %1$s is a number, always written in Western numerals. -->
+    <string name="title">Snakes and ladders</string>
+    <string name="roll">Roll the dice</string>
+    <string name="tablet_playing">Tablet is playing</string>
+    <string name="new_game">New game</string>
+    <string name="where_you">You: square %1$s</string>
+    <string name="where_tablet">Tablet: square %1$s</string>
+    <string name="you_rolled">You rolled %1$s.</string>
+    <string name="tablet_rolled">The tablet rolled %1$s.</string>
+    <string name="ladder_up">A ladder! Up to %1$s.</string>
+    <string name="snake_down">A snake. Down to %1$s.</string>
+    <string name="you_won">You won!</string>
+    <string name="you_reached_first">You reached the last square first.</string>
+    <string name="well_played">Well played!</string>
+    <string name="tablet_first">The tablet got there first this time.</string>
+    <string name="new_game_question">Start a new game?</string>
+    <string name="new_game_warning">This game will be cleared.</string>
+    <string name="keep_playing">Keep playing</string>
+    <string name="board">Snakes and ladders board</string>
+    <string name="dice">Dice</string>
+    <string name="dice_shows">Dice shows %1$s</string>
+
+    <!-- Playing against another person (PRD 6). -->
+    <string name="where_circle">Circle: square %1$s</string>
+    <string name="where_square">Square: square %1$s</string>
+    <string name="circle_roll">Circle: roll the dice</string>
+    <string name="square_roll">Square: roll the dice</string>
+    <string name="circle_rolled">Circle rolled %1$s.</string>
+    <string name="square_rolled">Square rolled %1$s.</string>
+    <string name="circle_won">Circle won!</string>
+    <string name="square_won">Square won!</string>
+    <string name="first_to_last">First to the last square.</string>
+
+    <!-- The Setup screen (PRD 7), seen only by the admin. -->
+    <string name="setup_title">Setup</string>
+    <string name="setup_intro">Options are changed in a Google Sheet, in a tab named Snakes with two columns: setting and value. Share the sheet as \"Anyone with the link can view\", then paste its link here.</string>
+    <string name="setup_link_label">Settings sheet link</string>
+    <string name="setup_save">Save</string>
+    <string name="setup_refresh">Refresh now</string>
+    <string name="setup_status">Status</string>
+    <string name="setup_current">Current settings</string>
+    <string name="setup_back">Back to the game</string>
+
+    <string name="status_no_link">No sheet link is saved. The game is using the default settings.</string>
+    <string name="status_fetching">Reading the sheet…</string>
+    <string name="status_never">The sheet has not been read yet.</string>
+    <!-- %1$s is a date and time. -->
+    <string name="status_last_read">Last read from the sheet: %1$s</string>
+    <string name="status_using_last">The game is still using the settings from that time.</string>
+    <string name="error_bad_link">This is not a Google Sheets link. Copy the link from the Share button of the sheet.</string>
+    <string name="error_unreachable">The sheet could not be reached. Check the Wi-Fi and try again.</string>
+    <string name="error_not_shared">The link did not open a sheet. Check the link, and that the sheet is shared as \"Anyone with the link can view\".</string>
+    <string name="error_no_tab">The sheet opened, but no settings were found. It needs a tab named Snakes with the setting names in the first column.</string>
+
+    <string name="source_sheet">From the sheet</string>
+    <string name="source_default">Default</string>
+    <!-- %1$s is what the sheet says, %2$s the list of allowed values. -->
+    <string name="source_rejected">Default. The sheet says \"%1$s\", which is not allowed. Use one of: %2$s.</string>
+    <string name="source_blank">Default. The sheet\'s value is empty. Use one of: %1$s.</string>
+</resources>
